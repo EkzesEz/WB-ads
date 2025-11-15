@@ -2,3 +2,5 @@ model/*
 venv/
 files/*
 release/
+__pycache__
+*.json
